@@ -1,0 +1,17 @@
+{
+  "name": "tst-api-backward-compatibility",
+  "displayName": "Automated Breaking-Change Detection for Public APIs and Schemas (Phát hiện tự động thay đổi phá vỡ tương thích API và Schema)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/tst-api-backward-compatibility",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Automated Breaking-Change Detection for Public APIs and Schemas | Phát hiện tự động thay đổi phá vỡ tương thích API và Schema - Phát hiện breaking change trên đặc tả REST/OpenAPI",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply tst-api-backward-compatibility (Phát hiện tự động thay đổi phá vỡ tương thích API và Schema) to my current task",
+    "Validate inputs and checklist for tst-api-backward-compatibility"
+  ]
+}
